@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Cantata+One&display=swap');
+
+.cantata-one-regular {
+    font-family: "Cantata One", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body,main{
+    width: 100%;
+    height: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: antiquewhite;
+    background-color: rgb(0, 0, 0);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+    font-family: "Cantata One" !important;
+    font-size: 30px;
+    text-shadow: 1px 1px 10px rgba(128, 128, 128, 0.486); 
+}
+
+main{
+    height: 68%;
+    display: flex;
+    justify-content:space-between;
+    padding: 0px 10px 0px 10px;
+}
+
+#video{
+    /* border: 2px green solid; */
+    height: 100%;
+    width: 56%;
+}
+
+#info{
+    /* border: 2px green solid; */
+    width:44%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#datos{
+    width: 80%;
+    height: 80%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;   
+}
+
+.infobotones{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* border: 1px solid rebeccapurple; */
+}
+.infobotones > h5{
+    font-weight:bolder;
+    font-size: 17px;
+}
+.infobotones > p{
+    font-size: 14px;
+}
+
+input{
+    width: 80%;
+    height: 24px;
+    border-radius: 5px;
+}
+
+select{
+    margin-bottom: 40px;
+    height: 22px;
+}
+
+.botones{
+        height: 40px;
+        width: 110px;
+        border-radius: 7px;
+        border: 1px black solid;
+        font-weight: 700;
+}
+#enviar{
+    background-color: rgb(91, 192, 91);
+}
+#reiniciar{
+    background-color: rgb(204, 76, 76);
+}
+
+footer{
+    height: 12%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
